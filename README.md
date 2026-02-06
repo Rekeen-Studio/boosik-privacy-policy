@@ -1,1 +1,0 @@
-# boosik-privacy-policy
